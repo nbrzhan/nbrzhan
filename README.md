@@ -18,9 +18,13 @@ I'm a third-year Software Engineering student at Astana IT University with hands
 
 | Project | Focus |
 |---|---|
+| [Helpdesk Hub](https://github.com/nbrzhan/helpdesk-hub) | FastAPI, SQLite, incident management, responsive dashboard, audit trail and integration tests |
+| [Booking API QA Lab](https://github.com/nbrzhan/booking-api-qa) | REST API test automation, negative and concurrency cases, SQL integrity, Postman and CI |
 | [Event Ticketing coursework](https://github.com/nbrzhan/wt2-5-bakirov) | Node.js, Express, PostgreSQL; web technologies coursework |
 | [Web portfolio](https://github.com/nbrzhan/nurzhanportfolio) | HTML portfolio coursework |
 | [Swim Coach website](https://github.com/nbrzhan/Swimcoachsite) | Frontend practice and service presentation |
+
+The two portfolio demos above were built with AI assistance using synthetic data. They are learning and demonstration projects, not commercial client work.
 
 ## What I'm looking for
 
